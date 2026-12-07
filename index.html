@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Yongjae Lim, a packet core software developer at Ericsson and the independent creator of SushiJaro. Selected iOS, web, and data projects.">
-  <meta name="theme-color" content="#f7f5ee">
+  <meta name="theme-color" content="#fbfaf7">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ko_KR">
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="ko" href="https://sushimara.info/portfolio/ko/">
   <link rel="alternate" hreflang="x-default" href="https://sushimara.info/portfolio/">
   <link rel="icon" href="assets/img/favicon.png">
-  <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/portfolio.js" defer></script>
 </head>
@@ -25,12 +25,13 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <div class="wrap header-inner">
-      <a class="wordmark" href="#hero" aria-label="Yongjae Lim, home">Y<span class="wordmark-stroke">/</span>L</a>
+      <a class="wordmark" href="#hero" aria-label="Yongjae Lim, home">YL</a>
       <div class="header-actions">
         <nav aria-label="Main navigation">
           <a href="#projects">Work</a>
           <a href="#resume">Experience</a>
-          <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
         </nav>
         <div class="language-switch" role="group" aria-label="Page language">
           <span lang="en" aria-label="English" aria-current="page">EN</span>
@@ -40,100 +41,67 @@
     </div>
   </header>
 
-  <main id="main">
-    <section class="wrap hero" id="hero" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <p class="label role">Software Developer · Ericsson</p>
-        <h1 id="page-title">Yongjae Lim<span>.</span></h1>
-        <p class="hero-intro">5G packet core engineering in Seoul, South Korea.</p>
-        <div class="hero-links">
-          <a class="primary-link" href="#projects">Selected work <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="https://www.linkedin.com/in/yongjae-lim">LinkedIn <span aria-hidden="true">↗</span></a>
-        </div>
+  <main id="main" tabindex="-1">
+    <section class="wrap intro" id="hero" aria-labelledby="page-title" data-catalogue>
+      <h1 id="page-title">Yongjae Lim</h1>
+      <div class="intro-copy">
+        <p>Software Developer at Ericsson</p>
+        <p>5G packet core engineering in Seoul, South Korea.</p>
       </div>
-      <figure class="portrait">
-        <img src="assets/img/portrait.jpg" alt="Yongjae Lim" width="690" height="920" fetchpriority="high">
-      </figure>
     </section>
 
-    <section class="wrap work" id="projects" aria-labelledby="work-title">
+    <section class="wrap work" id="projects" aria-labelledby="work-title" data-catalogue>
       <div class="section-head">
         <h2 id="work-title">Selected work</h2>
       </div>
-      <div class="work-grid">
-        <article class="project" id="sushijaro" aria-labelledby="sushijaro-title">
-          <header class="project-heading">
-            <div>
-              <p class="label">Independent · iOS &amp; web</p>
-              <h3 id="sushijaro-title">SushiJaro <span lang="ko">스시자로</span></h3>
-            </div>
-            <a class="circle-link" href="https://sushimara.info/" aria-label="Open the SushiJaro website">↗</a>
-          </header>
-          <figure class="project-art sushi-art">
-            <img class="sushi-map" src="assets/img/sushijaro-map.jpg" alt="SushiJaro clinic map centered on Tokyo" width="552" height="1200" loading="lazy">
-            <img class="sushi-price" src="assets/img/sushijaro-price-comparison.jpg" alt="SushiJaro compares published prices from Japanese clinics" width="552" height="1200" loading="lazy">
-          </figure>
-          <div class="project-body">
-            <p>I built the SwiftUI app, web interface, and data pipeline that turn Japanese clinic price tables into searchable comparisons for people researching Mounjaro prescriptions.</p>
-            <dl class="launch-results">
-              <div><dt>#9</dt><dd>South Korea App Store<br>Free Medical chart</dd></div>
-              <div><dt>#1</dt><dd>Japan Mounjaro information apps<br>Launch-day comparison</dd></div>
-            </dl>
-            <p class="fine-print">Launch day, November 17, 2026 (KST). The #1 result comes from comparing public listings in the Korean App Store’s top 100 free Medical apps that offered pricing and visit information for Japanese clinics prescribing Mounjaro.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://apps.apple.com/kr/app/id6835291281">App Store <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="https://sushimara.info/">Website <span aria-hidden="true">↗</span></a>
-            </div>
-            <aside class="press">
-              <div>
-                <h4>Joongboo Ilbo</h4>
-                <time datetime="2026-11-20">November 20, 2026</time>
+      <ul class="work-grid">
+          <li>
+            <a class="project-link" href="#sushijaro" aria-labelledby="sushijaro-label" aria-describedby="sushijaro-summary">
+              <div class="project-art sushijaro-art">
+                <img src="assets/img/sushijaro-map.jpg" alt="" width="552" height="1200" fetchpriority="high">
+                <img src="assets/img/sushijaro-price-comparison.jpg" alt="" width="552" height="1200">
               </div>
-              <p>The newspaper covered SushiJaro’s clinic listings and price comparison in its reporting on overseas prescriptions and medication safety.</p>
-              <a class="text-link" href="https://www.joongboo.com/news/articleView.html?idxno=363743060">Read the coverage <span aria-hidden="true">↗</span></a>
-            </aside>
-          </div>
-        </article>
-
-        <article class="project" id="makset" aria-labelledby="makset-title">
-          <header class="project-heading">
-            <div>
-              <p class="label">Independent · iPhone &amp; Apple Watch</p>
-              <h3 id="makset-title">MAKSET <span lang="ko">막셋</span></h3>
-            </div>
-            <a class="circle-link" href="https://apps.apple.com/kr/app/makset/id6835232912" aria-label="Open MAKSET in the App Store">↗</a>
-          </header>
-          <figure class="project-art makset-art">
-            <img src="assets/img/makset-workout.jpg" alt="MAKSET workout screen for recording weight, repetitions, and completed sets" width="552" height="1200" loading="lazy">
-          </figure>
-          <div class="project-body">
-            <p>A strength-training journal for logging sets, weights, reps, and rest. It compares workout volume and lets you complete sets from Apple Watch. Free to use without ads or an account.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://apps.apple.com/kr/app/makset/id6835232912">App Store <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project" id="villagates" aria-labelledby="villagates-title">
-          <header class="project-heading">
-            <div>
-              <p class="label">Independent · Geospatial web app</p>
-              <h3 id="villagates-title">VillaGates</h3>
-            </div>
-            <a class="circle-link" href="https://villagates.vercel.app/" aria-label="Open VillaGates">↗</a>
-          </header>
-          <figure class="project-art villa-art">
-            <img src="assets/img/villagates-map.jpg" alt="VillaGates map and redevelopment project list for the Seoul metropolitan area" width="1200" height="840" loading="lazy">
-          </figure>
-          <div class="project-body">
-            <p>A map-first research tool for redevelopment across Seoul, Gyeonggi, and Incheon. It brings public project records, transaction data, policy, and local news together at the project level.</p>
-            <p class="project-stack">Next.js · FastAPI · PostgreSQL/PostGIS · Python</p>
-            <div class="project-links">
-              <a class="text-link" href="https://villagates.vercel.app/">Explore VillaGates <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-      </div>
+              <div class="project-label">
+                <div>
+                  <h3 id="sushijaro-label">SushiJaro</h3>
+                  <p id="sushijaro-summary">Japanese clinic price comparison</p>
+                </div>
+                <span class="project-arrow" aria-hidden="true">→</span>
+              </div>
+              <span class="project-platform">iOS / Web</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-link" href="#makset" aria-labelledby="makset-label" aria-describedby="makset-summary">
+              <div class="project-art makset-art">
+                <img src="assets/img/makset-workout.jpg" alt="" width="552" height="1200">
+              </div>
+              <div class="project-label">
+                <div>
+                  <h3 id="makset-label">MAKSET</h3>
+                  <p id="makset-summary">Strength training journal</p>
+                </div>
+                <span class="project-arrow" aria-hidden="true">→</span>
+              </div>
+              <span class="project-platform">iPhone / Apple Watch</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-link" href="#villagates" aria-labelledby="villagates-label" aria-describedby="villagates-summary">
+              <div class="project-art villagates-art">
+                <img src="assets/img/villagates-map.jpg" alt="" width="1200" height="840">
+              </div>
+              <div class="project-label">
+                <div>
+                  <h3 id="villagates-label">VillaGates</h3>
+                  <p id="villagates-summary">Seoul metropolitan redevelopment map</p>
+                </div>
+                <span class="project-arrow" aria-hidden="true">→</span>
+              </div>
+              <span class="project-platform">Geospatial web app</span>
+            </a>
+          </li>
+      </ul>
 
       <div class="project-archive">
         <h3>Earlier projects</h3>
@@ -154,7 +122,80 @@
       </div>
     </section>
 
-    <section class="wrap resume" id="resume" aria-labelledby="resume-title">
+    <article class="wrap project-detail" id="sushijaro" aria-labelledby="sushijaro-title">
+      <a class="back-link" href="#projects"><span aria-hidden="true">←</span> All projects</a>
+      <header class="detail-heading">
+        <h1 id="sushijaro-title" tabindex="-1">SushiJaro</h1>
+        <p>Independent project / iOS / Web</p>
+      </header>
+      <div class="detail-grid">
+        <figure class="project-art sushijaro-art">
+          <img src="assets/img/sushijaro-map.jpg" alt="SushiJaro clinic map centered on Tokyo" width="552" height="1200" loading="lazy">
+          <img src="assets/img/sushijaro-price-comparison.jpg" alt="SushiJaro compares published prices from Japanese clinics" width="552" height="1200" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <p>I built the SwiftUI app, web interface, and data pipeline that turn Japanese clinic price tables into searchable comparisons for people researching Mounjaro prescriptions.</p>
+          <div class="project-links">
+            <a class="text-link" href="https://apps.apple.com/kr/app/id6835291281">App Store <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://sushimara.info/">Website <span aria-hidden="true">↗</span></a>
+          </div>
+          <dl class="launch-results">
+            <div><dt>#9</dt><dd>South Korea App Store<br>Free Medical chart</dd></div>
+            <div><dt>#1</dt><dd>Japan Mounjaro information apps<br>Launch-day comparison</dd></div>
+          </dl>
+          <p class="fine-print">Launch day, November 17, 2026 (KST). The #1 result comes from comparing public listings in the Korean App Store’s top 100 free Medical apps that offered pricing and visit information for Japanese clinics prescribing Mounjaro.</p>
+          <aside class="press">
+            <div>
+              <h2>Joongboo Ilbo</h2>
+              <time datetime="2026-11-20">November 20, 2026</time>
+            </div>
+            <p>The newspaper covered SushiJaro’s clinic listings and price comparison in its reporting on overseas prescriptions and medication safety.</p>
+            <a class="text-link" href="https://www.joongboo.com/news/articleView.html?idxno=363743060">Read the coverage <span aria-hidden="true">↗</span></a>
+          </aside>
+        </div>
+      </div>
+    </article>
+
+    <article class="wrap project-detail" id="makset" aria-labelledby="makset-title">
+      <a class="back-link" href="#projects"><span aria-hidden="true">←</span> All projects</a>
+      <header class="detail-heading">
+        <h1 id="makset-title" tabindex="-1">MAKSET</h1>
+        <p>Independent project / iPhone / Apple Watch</p>
+      </header>
+      <div class="detail-grid">
+        <figure class="project-art makset-art">
+          <img src="assets/img/makset-workout.jpg" alt="MAKSET workout screen for recording weight, repetitions, and completed sets" width="552" height="1200" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <p>A strength-training journal for logging sets, weights, reps, and rest. It compares workout volume and lets you complete sets from Apple Watch. Free to use without ads or an account.</p>
+          <div class="project-links">
+            <a class="text-link" href="https://apps.apple.com/kr/app/makset/id6835232912">App Store <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="wrap project-detail" id="villagates" aria-labelledby="villagates-title">
+      <a class="back-link" href="#projects"><span aria-hidden="true">←</span> All projects</a>
+      <header class="detail-heading">
+        <h1 id="villagates-title" tabindex="-1">VillaGates</h1>
+        <p>Independent project / Geospatial web app</p>
+      </header>
+      <div class="detail-grid">
+        <figure class="project-art villagates-art">
+          <img src="assets/img/villagates-map.jpg" alt="VillaGates map and redevelopment project list for the Seoul metropolitan area" width="1200" height="840" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <p>A map-first research tool for redevelopment across Seoul, Gyeonggi, and Incheon. It brings public project records, transaction data, policy, and local news together at the project level.</p>
+          <p class="project-stack">Next.js · FastAPI · PostgreSQL/PostGIS · Python</p>
+          <div class="project-links">
+            <a class="text-link" href="https://villagates.vercel.app/">Explore VillaGates <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="wrap resume" id="resume" aria-labelledby="resume-title" data-catalogue>
       <div class="section-head">
         <h2 id="resume-title">Experience</h2>
       </div>
@@ -242,8 +283,9 @@
       </div>
     </section>
 
-    <section class="wrap about" id="about" aria-labelledby="about-title">
+    <section class="wrap about" id="about" aria-labelledby="about-title" data-catalogue>
       <div class="about-copy">
+        <img class="portrait" src="assets/img/portrait.jpg" alt="Yongjae Lim" width="690" height="920" loading="lazy">
         <h2 id="about-title">About</h2>
         <p>I develop 5G packet core software at Ericsson in Seoul, working on the SMF and PGW control plane in C++. My work includes implementing 3GPP features and validating signaling flows across 4G and 5G.</p>
       </div>
@@ -271,7 +313,6 @@
         <a href="https://github.com/yongjaelim">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
       <p class="label copyright">© 2026 Yongjae Lim</p>
-      <figure class="contact-photo" hidden><img src="assets/img/bg.png" alt="" loading="lazy"></figure>
     </div>
   </footer>
 </body>

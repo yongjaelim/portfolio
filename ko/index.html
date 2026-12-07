@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="에릭슨에서 5G 패킷 코어 소프트웨어를 개발하는 임용재입니다. 스시자로, 막셋, VillaGates 프로젝트와 경력을 소개합니다.">
-  <meta name="theme-color" content="#f7f5ee">
+  <meta name="theme-color" content="#fbfaf7">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:locale:alternate" content="en_US">
@@ -24,12 +24,13 @@
   <a class="skip-link" href="#main">본문으로 바로가기</a>
   <header class="site-header" id="top">
     <div class="wrap header-inner">
-      <a class="wordmark" href="#hero" aria-label="임용재, 처음으로">Y<span class="wordmark-stroke">/</span>L</a>
+      <a class="wordmark" href="#hero" aria-label="임용재, 처음으로">YL</a>
       <div class="header-actions">
         <nav aria-label="주 메뉴">
           <a href="#projects" lang="en">Work</a>
           <a href="#resume" lang="en">Experience</a>
-          <a class="nav-contact" href="#contact" lang="en">Contact <span aria-hidden="true">↗</span></a>
+          <a href="#about" lang="en">About</a>
+          <a href="#contact" lang="en">Contact</a>
         </nav>
         <div class="language-switch" role="group" aria-label="페이지 언어">
           <a href="../" hreflang="en" lang="en" aria-label="English">EN</a>
@@ -39,100 +40,67 @@
     </div>
   </header>
 
-  <main id="main">
-    <section class="wrap hero" id="hero" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <p class="label role" lang="en">Software Developer · Ericsson</p>
-        <h1 id="page-title">임용재<span>.</span></h1>
-        <p class="hero-intro" lang="en">5G packet core engineering in Seoul, South Korea.</p>
-        <div class="hero-links">
-          <a class="primary-link" href="#projects">프로젝트 보기 <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="https://www.linkedin.com/in/yongjae-lim">LinkedIn <span aria-hidden="true">↗</span></a>
-        </div>
+  <main id="main" tabindex="-1">
+    <section class="wrap intro" id="hero" aria-labelledby="page-title" data-catalogue>
+      <h1 id="page-title">임용재</h1>
+      <div class="intro-copy" lang="en">
+        <p>Software Developer at Ericsson</p>
+        <p>5G packet core engineering in Seoul, South Korea.</p>
       </div>
-      <figure class="portrait">
-        <img src="../assets/img/portrait.jpg" alt="임용재" width="690" height="920" fetchpriority="high">
-      </figure>
     </section>
 
-    <section class="wrap work" id="projects" aria-labelledby="work-title">
+    <section class="wrap work" id="projects" aria-labelledby="work-title" data-catalogue>
       <div class="section-head">
         <h2 id="work-title">대표 프로젝트</h2>
       </div>
-      <div class="work-grid">
-        <article class="project" id="sushijaro" aria-labelledby="sushijaro-title">
-          <header class="project-heading">
-            <div>
-              <p class="label">개인 프로젝트 · iOS 및 웹</p>
-              <h3 id="sushijaro-title">스시자로 <span lang="en">SushiJaro</span></h3>
-            </div>
-            <a class="circle-link" href="https://sushimara.info/" aria-label="스시자로 웹사이트 열기">↗</a>
-          </header>
-          <figure class="project-art sushi-art">
-            <img class="sushi-map" src="../assets/img/sushijaro-map.jpg" alt="스시자로의 도쿄 지역 병원 지도" width="552" height="1200" loading="lazy">
-            <img class="sushi-price" src="../assets/img/sushijaro-price-comparison.jpg" alt="스시자로의 일본 마운자로 처방 병원 가격 비교 화면" width="552" height="1200" loading="lazy">
-          </figure>
-          <div class="project-body">
-            <p>일본 마운자로 처방 병원의 공개 가격표를 한곳에서 검색하고 비교할 수 있도록 SwiftUI 앱, 웹 서비스, 데이터 처리 파이프라인을 개발했습니다.</p>
-            <dl class="launch-results">
-              <div><dt>#9</dt><dd>한국 App Store<br>의료 무료 차트</dd></div>
-              <div><dt>#1</dt><dd>일본 마운자로 정보 특화 앱<br>출시일 자체 비교</dd></div>
-            </dl>
-            <p class="fine-print">2026년 11월 17일(한국 시간) 출시일 기준입니다. 1위는 한국 App Store 의료 무료 차트 상위 100개 앱 중 일본 마운자로 처방 병원의 가격과 방문 정보를 제공하는 앱을 공개 설명으로 비교한 결과입니다.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://apps.apple.com/kr/app/id6835291281">App Store <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="https://sushimara.info/">웹사이트 <span aria-hidden="true">↗</span></a>
-            </div>
-            <aside class="press">
-              <div>
-                <h4>중부일보</h4>
-                <time datetime="2026-11-20">2026년 11월 20일</time>
+      <ul class="work-grid">
+          <li>
+            <a class="project-link" href="#sushijaro" aria-labelledby="sushijaro-label" aria-describedby="sushijaro-summary">
+              <div class="project-art sushijaro-art">
+                <img src="../assets/img/sushijaro-map.jpg" alt="" width="552" height="1200" fetchpriority="high">
+                <img src="../assets/img/sushijaro-price-comparison.jpg" alt="" width="552" height="1200">
               </div>
-              <p>중부일보는 해외 원정 처방과 의약품 안전을 다룬 기사에서 스시자로의 병원 목록과 가격 비교 기능을 소개했습니다.</p>
-              <a class="text-link" href="https://www.joongboo.com/news/articleView.html?idxno=363743060">기사 보기 <span aria-hidden="true">↗</span></a>
-            </aside>
-          </div>
-        </article>
-
-        <article class="project" id="makset" aria-labelledby="makset-title">
-          <header class="project-heading">
-            <div>
-              <p class="label">개인 프로젝트 · iPhone 및 Apple Watch</p>
-              <h3 id="makset-title">막셋 <span lang="en">MAKSET</span></h3>
-            </div>
-            <a class="circle-link" href="https://apps.apple.com/kr/app/makset/id6835232912" aria-label="App Store에서 막셋 보기">↗</a>
-          </header>
-          <figure class="project-art makset-art">
-            <img src="../assets/img/makset-workout-ko.jpg" alt="막셋에서 중량, 횟수, 완료한 세트를 기록하는 화면" width="552" height="1200" loading="lazy">
-          </figure>
-          <div class="project-body">
-            <p>세트별 중량과 횟수, 휴식 시간을 기록하는 근력 운동 일지입니다. 이전 운동과 볼륨을 비교하고 Apple Watch에서 세트를 완료할 수 있습니다. 광고나 가입 없이 무료로 기록할 수 있습니다.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://apps.apple.com/kr/app/makset/id6835232912">App Store <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project" id="villagates" aria-labelledby="villagates-title">
-          <header class="project-heading">
-            <div>
-              <p class="label">개인 프로젝트 · 공간정보 웹앱</p>
-              <h3 id="villagates-title">VillaGates</h3>
-            </div>
-            <a class="circle-link" href="https://villagates.vercel.app/" aria-label="VillaGates 열기">↗</a>
-          </header>
-          <figure class="project-art villa-art">
-            <img src="../assets/img/villagates-map.jpg" alt="VillaGates의 수도권 정비사업 지도와 목록" width="1200" height="840" loading="lazy">
-          </figure>
-          <div class="project-body">
-            <p>서울·경기·인천의 정비사업을 지도에서 살펴보는 서비스입니다. 공개 사업 자료와 부동산 실거래, 정책, 지역 뉴스를 사업별로 모아 볼 수 있습니다.</p>
-            <p class="project-stack">Next.js · FastAPI · PostgreSQL/PostGIS · Python</p>
-            <div class="project-links">
-              <a class="text-link" href="https://villagates.vercel.app/">VillaGates 둘러보기 <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-      </div>
+              <div class="project-label">
+                <div>
+                  <h3 id="sushijaro-label">스시자로</h3>
+                  <p id="sushijaro-summary">일본 병원 가격 비교</p>
+                </div>
+                <span class="project-arrow" aria-hidden="true">→</span>
+              </div>
+              <span class="project-platform">iOS / 웹</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-link" href="#makset" aria-labelledby="makset-label" aria-describedby="makset-summary">
+              <div class="project-art makset-art">
+                <img src="../assets/img/makset-workout-ko.jpg" alt="" width="552" height="1200">
+              </div>
+              <div class="project-label">
+                <div>
+                  <h3 id="makset-label">막셋</h3>
+                  <p id="makset-summary">근력 운동 기록</p>
+                </div>
+                <span class="project-arrow" aria-hidden="true">→</span>
+              </div>
+              <span class="project-platform">iPhone / Apple Watch</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-link" href="#villagates" aria-labelledby="villagates-label" aria-describedby="villagates-summary">
+              <div class="project-art villagates-art">
+                <img src="../assets/img/villagates-map.jpg" alt="" width="1200" height="840">
+              </div>
+              <div class="project-label">
+                <div>
+                  <h3 id="villagates-label">VillaGates</h3>
+                  <p id="villagates-summary">수도권 정비사업 지도</p>
+                </div>
+                <span class="project-arrow" aria-hidden="true">→</span>
+              </div>
+              <span class="project-platform">공간정보 웹앱</span>
+            </a>
+          </li>
+      </ul>
 
       <div class="project-archive">
         <h3>이전 프로젝트</h3>
@@ -153,7 +121,80 @@
       </div>
     </section>
 
-    <section class="wrap resume" id="resume" aria-labelledby="resume-title">
+    <article class="wrap project-detail" id="sushijaro" aria-labelledby="sushijaro-title">
+      <a class="back-link" href="#projects"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+      <header class="detail-heading">
+        <h1 id="sushijaro-title" tabindex="-1">스시자로</h1>
+        <p>개인 프로젝트 / iOS / 웹</p>
+      </header>
+      <div class="detail-grid">
+        <figure class="project-art sushijaro-art">
+          <img src="../assets/img/sushijaro-map.jpg" alt="스시자로의 도쿄 지역 병원 지도" width="552" height="1200" loading="lazy">
+          <img src="../assets/img/sushijaro-price-comparison.jpg" alt="스시자로의 일본 마운자로 처방 병원 가격 비교 화면" width="552" height="1200" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <p>일본 마운자로 처방 병원의 공개 가격표를 한곳에서 검색하고 비교할 수 있도록 SwiftUI 앱, 웹 서비스, 데이터 처리 파이프라인을 개발했습니다.</p>
+          <div class="project-links">
+            <a class="text-link" href="https://apps.apple.com/kr/app/id6835291281">App Store <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://sushimara.info/">웹사이트 <span aria-hidden="true">↗</span></a>
+          </div>
+          <dl class="launch-results">
+            <div><dt>#9</dt><dd>한국 App Store<br>의료 무료 차트</dd></div>
+            <div><dt>#1</dt><dd>일본 마운자로 정보 특화 앱<br>출시일 자체 비교</dd></div>
+          </dl>
+          <p class="fine-print">2026년 11월 17일(한국 시간) 출시일 기준입니다. 1위는 한국 App Store 의료 무료 차트 상위 100개 앱 중 일본 마운자로 처방 병원의 가격과 방문 정보를 제공하는 앱을 공개 설명으로 비교한 결과입니다.</p>
+          <aside class="press">
+            <div>
+              <h2>중부일보</h2>
+              <time datetime="2026-11-20">2026년 11월 20일</time>
+            </div>
+            <p>중부일보는 해외 원정 처방과 의약품 안전을 다룬 기사에서 스시자로의 병원 목록과 가격 비교 기능을 소개했습니다.</p>
+            <a class="text-link" href="https://www.joongboo.com/news/articleView.html?idxno=363743060">기사 보기 <span aria-hidden="true">↗</span></a>
+          </aside>
+        </div>
+      </div>
+    </article>
+
+    <article class="wrap project-detail" id="makset" aria-labelledby="makset-title">
+      <a class="back-link" href="#projects"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+      <header class="detail-heading">
+        <h1 id="makset-title" tabindex="-1">막셋</h1>
+        <p>개인 프로젝트 / iPhone / Apple Watch</p>
+      </header>
+      <div class="detail-grid">
+        <figure class="project-art makset-art">
+          <img src="../assets/img/makset-workout-ko.jpg" alt="막셋에서 중량, 횟수, 완료한 세트를 기록하는 화면" width="552" height="1200" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <p>세트별 중량과 횟수, 휴식 시간을 기록하는 근력 운동 일지입니다. 이전 운동과 볼륨을 비교하고 Apple Watch에서 세트를 완료할 수 있습니다. 광고나 가입 없이 무료로 기록할 수 있습니다.</p>
+          <div class="project-links">
+            <a class="text-link" href="https://apps.apple.com/kr/app/makset/id6835232912">App Store <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="wrap project-detail" id="villagates" aria-labelledby="villagates-title">
+      <a class="back-link" href="#projects"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+      <header class="detail-heading">
+        <h1 id="villagates-title" tabindex="-1">VillaGates</h1>
+        <p>개인 프로젝트 / 공간정보 웹앱</p>
+      </header>
+      <div class="detail-grid">
+        <figure class="project-art villagates-art">
+          <img src="../assets/img/villagates-map.jpg" alt="VillaGates의 수도권 정비사업 지도와 목록" width="1200" height="840" loading="lazy">
+        </figure>
+        <div class="project-body">
+          <p>서울·경기·인천의 정비사업을 지도에서 살펴보는 서비스입니다. 공개 사업 자료와 부동산 실거래, 정책, 지역 뉴스를 사업별로 모아 볼 수 있습니다.</p>
+          <p class="project-stack">Next.js · FastAPI · PostgreSQL/PostGIS · Python</p>
+          <div class="project-links">
+            <a class="text-link" href="https://villagates.vercel.app/">VillaGates 둘러보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="wrap resume" id="resume" aria-labelledby="resume-title" data-catalogue>
       <div class="section-head">
         <h2 id="resume-title">경력</h2>
       </div>
@@ -241,8 +282,9 @@
       </div>
     </section>
 
-    <section class="wrap about" id="about" aria-labelledby="about-title">
+    <section class="wrap about" id="about" aria-labelledby="about-title" data-catalogue>
       <div class="about-copy">
+        <img class="portrait" src="../assets/img/portrait.jpg" alt="임용재" width="690" height="920" loading="lazy">
         <h2 id="about-title">소개</h2>
         <p>서울 에릭슨에서 C++로 5G 패킷 코어의 SMF·PGW 제어 평면을 개발합니다. 3GPP 표준 기능을 구현하고 4G·5G 시그널링 흐름을 검증합니다.</p>
       </div>
@@ -270,7 +312,6 @@
         <a href="https://github.com/yongjaelim">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
       <p class="label copyright" lang="en">© 2026 Yongjae Lim</p>
-      <figure class="contact-photo" hidden><img src="../assets/img/bg.png" alt="" loading="lazy"></figure>
     </div>
   </footer>
 </body>
