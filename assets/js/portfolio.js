@@ -1,44 +1,49 @@
-const contactLink = document.querySelector('.nav-contact');
-const contactPhoto = document.querySelector('.contact-photo');
+const catalogueSections = document.querySelectorAll('[data-catalogue]');
+const projectDetails = [...document.querySelectorAll('.project-detail')];
+const projectLinks = [...document.querySelectorAll('.project-link')];
+const navigation = [...document.querySelectorAll('.site-header nav a')];
+const languageLink = document.querySelector('.language-switch a');
 
-contactLink.addEventListener('click', () => {
-  contactPhoto.hidden = false;
-});
+let activeProject;
 
-const navLinks = [...document.querySelectorAll('.site-header nav a')];
-const sections = navLinks.map(link => document.querySelector(link.hash));
+function updateView() {
+  const target = document.getElementById(location.hash.slice(1));
+  const nextProject = target?.closest('.project-detail');
+  const previousProject = activeProject;
+  activeProject = nextProject;
 
-const updateNavigation = () => {
-  const readingLine = Math.min(window.innerHeight * 0.36, 270);
-  const active = sections.findLast(section => section.getBoundingClientRect().top <= readingLine);
-  navLinks.forEach(link => {
-    if (link.hash === (active && '#' + active.id)) {
+  catalogueSections.forEach(section => { section.hidden = Boolean(nextProject); });
+  projectDetails.forEach(project => {
+    project.toggleAttribute('data-active', project === nextProject);
+    project.hidden = project !== nextProject;
+  });
+
+  const alternate = new URL(languageLink.href);
+  alternate.hash = location.hash;
+  languageLink.href = alternate.href;
+
+  const currentSection = nextProject ? '#projects' : location.hash || '#projects';
+  navigation.forEach(link => {
+    if (link.hash === currentSection) {
       link.setAttribute('aria-current', 'location');
     } else {
       link.removeAttribute('aria-current');
     }
   });
-};
 
-let pendingFrame = 0;
-const queueNavigationUpdate = () => {
-  if (pendingFrame) return;
-  pendingFrame = requestAnimationFrame(() => {
-    pendingFrame = 0;
-    updateNavigation();
-  });
-};
+  if (nextProject && nextProject !== previousProject) {
+    nextProject.scrollIntoView({ block: 'start' });
+    nextProject.querySelector('h1').focus({ preventScroll: true });
+  } else if (previousProject && !nextProject) {
+    if (!target || target.id === 'projects') {
+      const returnLink = projectLinks.find(link => link.hash === '#' + previousProject.id);
+      returnLink.focus({ preventScroll: true });
+      returnLink.scrollIntoView({ block: 'nearest' });
+    } else {
+      target.scrollIntoView({ block: 'start' });
+    }
+  }
+}
 
-window.addEventListener('scroll', queueNavigationUpdate, { passive: true });
-window.addEventListener('resize', queueNavigationUpdate);
-updateNavigation();
-
-const languageLink = document.querySelector('.language-switch a');
-const updateLanguageLink = () => {
-  const destination = new URL(languageLink.href);
-  destination.hash = window.location.hash;
-  languageLink.href = destination.href;
-};
-
-window.addEventListener('hashchange', updateLanguageLink);
-updateLanguageLink();
+window.addEventListener('hashchange', updateView);
+updateView();
